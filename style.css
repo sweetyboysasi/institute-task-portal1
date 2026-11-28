@@ -1,0 +1,146 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #eef1f7;
+  color: #14213d;
+}
+
+.hidden { display: none; }
+
+/* ---------- Login ---------- */
+.login-wrap {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.login-box {
+  width: 100%;
+  max-width: 380px;
+  background: #fff;
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.login-box h1 { margin-top: 0; }
+.hint { font-size: 13px; color: #5b6785; }
+
+label { display: block; margin-top: 14px; font-weight: bold; }
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border: 1.5px solid #ccd3e3;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+input.invalid { border-color: #d32f2f; }
+
+.error { color: #d32f2f; font-size: 13px; min-height: 16px; margin-top: 4px; }
+
+button {
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.login-box button {
+  width: 100%;
+  margin-top: 16px;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #2b3fd6;
+  color: #fff;
+  font-weight: bold;
+}
+
+/* ---------- Dashboard ---------- */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+  background: #fff;
+  border-bottom: 1px solid #d6dcea;
+}
+
+.topbar h1 { margin: 0; font-size: 22px; }
+.topbar button {
+  padding: 8px 14px;
+  border: 1.5px solid #ccd3e3;
+  background: transparent;
+  border-radius: 8px;
+}
+
+main { max-width: 1100px; margin: 0 auto; padding: 24px; }
+
+/* ---------- Summary counters ---------- */
+.counters {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.counter {
+  background: #fff;
+  padding: 18px;
+  border-radius: 12px;
+  border-left: 6px solid #2b3fd6;
+}
+
+.counter h2 { margin: 0; font-size: 36px; }
+.counter p { margin: 6px 0 0; color: #5b6785; }
+.counter.done { border-left-color: #2e9e55; }
+.counter.pend { border-left-color: #e0b400; }
+
+/* ---------- Task cards ---------- */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 14px;
+}
+
+.card {
+  padding: 16px;
+  border-radius: 12px;
+  border: 2px solid;
+  border-left-width: 6px;
+}
+
+.card h3 { margin: 8px 0; }
+.card p { margin: 0 0 8px; }
+
+.card select {
+  width: 100%;
+  margin-top: 10px;
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  border: 1.5px solid currentColor;
+}
+
+/* Status colors */
+.card.pending   { background: #fff6cc; border-color: #e0b400; color: #6b5400; }  /* Yellow */
+.card.progress  { background: #e0edff; border-color: #2f7ae5; color: #0f3f85; }  /* Blue   */
+.card.completed { background: #dff5e5; border-color: #2e9e55; color: #145a2d; }  /* Green  */
+
+/* ---------- Responsive ---------- */
+@media (max-width: 640px) {
+  .counters { grid-template-columns: 1fr; }
+  .topbar { padding: 14px 16px; }
+  main { padding: 16px; }
+}

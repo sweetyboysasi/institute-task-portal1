@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mentor Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="dashboard.js" defer></script>
+</head>
+<body data-role="Mentor">
+
+  <header class="topbar">
+    <div>
+      <h1>Mentor Dashboard</h1>
+      <small id="who"></small>
+    </div>
+    <button id="logoutBtn" type="button">Logout</button>
+  </header>
+
+  <main>
+    <div class="counters">
+      <div class="counter total"><h2 id="cTotal">0</h2><p>Total Tasks</p></div>
+      <div class="counter done"><h2 id="cDone">0</h2><p>Completed Tasks</p></div>
+      <div class="counter pend"><h2 id="cPend">0</h2><p>Pending Tasks</p></div>
+    </div>
+
+    <h3>All Student Tasks</h3>
+    <div class="grid" id="taskGrid"></div>
+  </main>
+
+</body>
+</html>

@@ -1,0 +1,32 @@
+\<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login - Institute Portal</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="login.js" defer></script>
+</head>
+<body>
+
+  <section class="login-wrap">
+    <form id="loginForm" class="login-box" novalidate>
+      <h1>Institute Portal</h1>
+      <p class="hint">Student: student@institute.edu / student123<br>
+         Mentor: mentor@institute.edu / mentor123</p>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="you@institute.edu">
+      <div class="error" id="emailErr"></div>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" placeholder="Enter password">
+      <div class="error" id="passErr"></div>
+
+      <div class="error" id="formErr"></div>
+      <button type="submit">Login</button>
+    </form>
+  </section>
+
+</body>
+</html>
